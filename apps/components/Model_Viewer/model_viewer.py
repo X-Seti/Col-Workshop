@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-#this belongs in apps/components/Model_Viewer/model_viewer.py - Version: 12
+#this belongs in apps/components/Model_Viewer/model_viewer.py - Version: 13
 # X-Seti - May10 2026 - IMG Factory 1.6 - DFF Model Viewer
 """
 DFF Model Viewer - OpenGL hardware 3D viewer for GTA RenderWare DFF files.
@@ -87,7 +87,7 @@ DEBUG_STANDALONE = False
 
 App_name  = "Model Viewer"
 App_release      = 23                              # raise by hand for each release
-App_file_version = 12                             # must match Version: N at the top (tests/test_app_build.py)
+App_file_version = 13                             # must match Version: N at the top (tests/test_app_build.py)
 App_build        = f"{App_release}.{App_file_version}"   # e.g. 23.N
 App_date         = "May 2026"
 Build            = f"Build {App_build}"
@@ -742,7 +742,7 @@ class ModelViewer(RibbonIconsMixin, RibbonMixin, GUIWorkshop): #vers 3
             if self.app_settings:
                 _colors = self.app_settings.get_theme_colors()
                 _ic = _colors.get('bg_panel', _colors.get('accent_primary', '#4a9fd4'))
-            self.setWindowIcon(SVGIconFactory.mesh_icon(32, _ic))
+            self.setWindowIcon(SVGIconFactory.viewer_app_icon(32))
         except Exception:
             pass
 

@@ -325,7 +325,7 @@ class COLSetupUIMixin(TitlebarMixin): #vers 2
             self._outer_docks.append(files_dock)
             self._col_list_header = files_dock._title_label      # "COL Files  (n)" shown in the title
             add_title_widget(files_dock, self.col_search_btn)
-        models_dock = add_outer_dock(self, outer_mw, "Models", middle_panel, 250)
+        models_dock = add_outer_dock(self, outer_mw, "Col Controls", middle_panel, 250)
         self._outer_docks.append(models_dock)
         if left_panel is not None:
             outer_mw.splitDockWidget(self._outer_docks[0], models_dock, Qt.Orientation.Horizontal)
@@ -719,8 +719,8 @@ class COLSetupUIMixin(TitlebarMixin): #vers 2
         panel = QFrame()
         panel.setFrameStyle(QFrame.Shape.StyledPanel)
         panel.setMinimumWidth(100)                       # no max: dock column sets the width
-
         panel.setMinimumHeight(90)                       # a few rows; dock can't crush it
+
         layout = QVBoxLayout(panel)
         layout.setContentsMargins(5, 5, 5, 5)
         layout.setSpacing(4)
